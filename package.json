@@ -1,0 +1,10 @@
+{
+  "name": "career-ops-plugin-job-alerts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "career-ops plugin: job alert emails (Indeed, LinkedIn) from Gmail into the pipeline, one lead per job.",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node test/smoke.mjs" }
+}

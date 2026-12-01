@@ -1,0 +1,14 @@
+{
+  "id": "job-alerts",
+  "name": "career-ops-plugin-job-alerts",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "description": "Job alert emails (Indeed, LinkedIn) from your own Gmail into the pipeline, one lead per job with its own title, company and place; read-only.",
+  "hooks": ["ingest"],
+  "jobPostings": true,
+  "requiredEnv": ["GMAIL_CLIENT_ID", "GMAIL_CLIENT_SECRET", "GMAIL_REFRESH_TOKEN"],
+  "allowedHosts": ["oauth2.googleapis.com", "gmail.googleapis.com"],
+  "skill": "skill.md",
+  "humanInTheLoop": true,
+  "homepage": "https://github.com/SalvadorCorreia/career-ops-plugin-job-alerts"
+}
